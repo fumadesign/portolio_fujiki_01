@@ -1,0 +1,407 @@
+@charset "utf-8";
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Altivo','Plus Jakarta Sans','Space Grotesk','Inter','Zen Kaku Gothic New', sans-serif;
+    background-color: #FFFEFB;
+    color:#3a3a3a;
+}
+
+img {
+    width: auto;
+}
+
+/* indexページのh3セクション見出し */
+.head_en {
+    margin-left: 8px;
+    font-size: 16px;
+}
+
+.head_ja{
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+.section-head{
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+    margin-bottom: 80px;
+}
+
+/* リンクボタン */
+.PC_btn {
+    background-color: #fff;
+    display: flex;
+    width: 336px;
+    height: 56px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 160px;
+    border: .5px solid #3a3a3a;
+    z-index: 1;
+}
+
+.PC_btn:hover{  
+    box-shadow: inset 0px 0px 0px 4px red;
+}
+
+.PC_btn_contact_center{
+    display: flex;
+    justify-content: center;
+    margin: 160px auto 200px;
+}
+
+.PC_btn_contact_center:hover{
+    box-shadow: inset 0px 0px 0px 4px red
+}
+
+/* ヘッダーセクション */
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.74%;
+    width: 100%;
+    top: 30px;
+    z-index: 99998;
+    background-color: #fff;
+}
+
+.header-nav ul {
+    display: flex;
+    gap: 26px;
+}
+
+.logo {
+    width: 160px;
+}
+
+/* PC版ではハンバーガー、SP版navを非表示にする */
+.hamburger,
+.header-nav-sp {
+    display: none;
+}
+
+/* 1100pxを下回るとハンバーガーが出るように切り替わる */
+@media screen and (max-width: 1100px){
+    .header-nav{
+        display: none;
+    }
+    .hamburger {
+        display: block;
+        width: 54px;
+        height: 54px;
+        position: absolute;
+        right: 20px;
+        cursor: pointer;
+        z-index: 99999;
+    }
+
+    .hamburger span{
+        position: absolute;
+        width: 40px;
+        height: 2px;
+        background-color: #fff;
+        top: 50%;
+        left: 7px;
+        transition: 0.3s;
+    }
+
+    /* 疑似要素 */
+    .hamburger::before{
+        position: absolute;
+        content:"";
+        width: 40px;
+        height: 2px;
+        background-color: #3a3a3a;
+        top: 14px;
+        left: 7px;
+        transition: 0.3s;
+    }
+
+    .hamburger::after{
+        position: absolute;
+        content:"";
+        width: 40px;
+        height: 2px;
+        background-color: #3a3a3a;
+        bottom: 14px;
+        left: 7px;
+        transition: 0.3s;
+    }
+
+    /* openついたときの実装 */
+/* .open span { 
+    background-color: transparent;
+}*/
+
+.open::before {
+    transform: rotate(45deg);
+    top: 27px;
+}
+.open::after {
+    transform: rotate(-45deg);
+    top: 27px;
+    bottom: auto;
+}
+
+.header-nav-sp {
+    width: 100%;
+    height: 100vh;
+    background-color:#FFFEFB;
+    position: absolute;
+    top: -30px;
+    left: 0px;
+}
+}
+
+.header-nav-sp li{
+    color: #3a3a3a;
+}
+
+.header-nav-sp ul{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+}
+
+
+/* CONCEPTセクション */
+#CONCEPT {
+    max-width: 1120px;
+    margin: 208px auto 200px;
+    text-align: center;
+}
+.concept_sec{
+    background-image: url(../images/rainbow_img.png);
+    background-repeat: no-repeat;
+    margin: 0 auto;
+}
+
+.catch_copy{
+    font-size: 64px;
+    line-height: 1.5;
+    padding-bottom: 64px;
+    font-weight:600;
+    position:relative;
+}
+
+.catch_copy::before{
+    content:url(../images/rainbow_img.png);
+    position: absolute;
+}
+
+.concept_txt{
+    width: 815px;
+    font-size: 20px;
+    text-align: left;
+    margin: 0 auto;
+    line-height: 2.0;
+}
+
+.PC_btn_concept{
+    display: flex;
+    justify-content: center;
+    margin: 80px auto 0px;
+}
+
+/* ABOUT_MEセクション */
+#ABOUT_ME{
+    padding: 200px 0px 160px 160px;
+    background-color: #FFF9AE;
+    width: 1200px;
+    border-radius: 0px 160px 0px 0px;
+}
+
+.about_me_txt{
+    font-size: 16px;
+    line-height: 2.0;
+    width: 558px;
+}
+
+.about_me_inner{
+    display: flex;
+    gap: 100px;
+}
+
+.profile_pic{
+    border-radius: 16px;
+}
+
+.PC_btn_aboutme{
+    display: flex;
+    justify-content: center;
+    margin: 48px auto 0px;
+}
+
+/* WORKSセクション */
+#WORKS{
+    margin-top: 200px;
+}
+.all_works a{
+    display: flex;
+}
+
+.mockup_container{
+    display: flex;
+}
+
+.mockup_container img{
+    width: 100%;
+}
+
+.works_card{
+    width: 25%;
+    border: 1px solid #3a3a3a;
+    border-radius: 16px;
+    background-color: #fff;
+    margin-right: 16px;
+}
+
+.works_card p{
+    font-size: 20px;
+    margin-top: 24px;
+    text-align: center;
+}
+/* WORK FLOWセクション */
+.work_flow_contents{
+    display: flex;
+}
+
+.work_flow_txt h4{
+    font-size: 20px;
+}
+
+.work_flow_detail_inner p{
+    font-size: 14px;
+    width:454px;
+    line-height: 2.0;
+}
+
+.work_flow_detail{
+    display: flex;
+    margin-bottom: 64px;
+}
+
+.work_flow_imgs{
+    margin-left: 74px;
+}
+
+.work_flow_imgs p{
+    font-size: 16px;
+    width: 256px;
+    margin: 20px auto 0px;
+    line-height: 2.0;
+}
+
+.work_flow_imgs_inner{
+    margin-bottom: 40px;
+}
+
+.detail_01, .detail_02, .detail_03, .detail_04,.detail_05,.detail_06{
+    font-size: 20px;
+    width: 64px;
+}
+
+.detail_01{
+    background: url(../images/pink_head.svg);
+    background-repeat: no-repeat;
+    background-size: 64px;
+
+}
+
+.detail_02{
+    background: url(../images/orange_head.svg);
+    background-repeat: no-repeat;
+    background-size: 64px;
+}
+
+.detail_03{
+    background: url(../images/yellow_head.svg);
+    background-repeat: no-repeat;
+    background-size: 64px;
+}
+
+.detail_04{
+    background: url(../images/green_head.svg);
+    background-repeat: no-repeat;
+    background-size: 64px;
+}
+
+.detail_05{
+    background: url(../images/blue_head.svg);
+    background-repeat: no-repeat;
+    background-size: 64px;
+}
+
+.detail_06{
+    background: url(../images/pink_head.svg);
+    background-repeat: no-repeat;
+    background-size: 64px;
+}
+
+/* CONTACTセクション */
+#CONTACT{
+    margin-left: 160px;
+    background-image: url(../images/background_snail.svg);
+    background-repeat: no-repeat;
+
+}
+
+#CONTACT p {
+    margin-bottom: 32px;
+    line-height: 2.0;
+}
+
+#CONTACT .PC_btn{
+    margin: 128px auto 200px;
+}
+
+.conctact_innerwrap{
+    width: 444px;
+}
+
+/* フッターセクション */
+#footer{
+    width:90%;
+    margin-left: 0;
+    padding: 80px 160px 40px 80px;
+    border-radius: 0px 0px 160px 0px;
+    background-color: #F9F9F9;
+    position: relative;
+}
+.footer_inner{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-logo{
+    width: 160px;
+}
+
+.footer_main{
+    text-align: right;
+}
+
+.footer-nav{
+    margin-bottom:80px;
+}
+
+.footer-nav ul {
+    display: flex;
+    gap: 26px;
+}
+
+.to_Top_btn{
+    position: absolute;
+    right: 0;
+    top: 30%;
+}
+

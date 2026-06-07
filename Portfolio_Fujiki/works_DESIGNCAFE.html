@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fuma design Portfolio</title>
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <!--GoogleFonts読み込み-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@300..700&family=Zen+Kaku+Gothic+New&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/works.css">
+</head>
+
+<body>
+    <!-- ヘッダー部分 -->
+    <header id="header">
+        <h1 class="logo">
+            <a href="./index.html">
+                <img src="./images/logo_icon.svg" alt="fuma design logo" />
+            </a>
+        </h1>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="about_me.html">ABOUT ME</a></li>
+                <li><a href="all_works.html">WORKS</a></li>
+                <li><a href="#WORK_FLOW">WORK FLOW</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <!-- コーディング5回目で ハンバーガー追記 -->
+        <div class="hamburger">
+            <span></span>
+        </div>
+
+        <!-- sp版ハンバーガー押したときにでるli -->
+        <nav class="header-nav-sp">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="about_me.html">ABOUT ME</a></li>
+                <li><a href="all_works.html">WORKS</a></li>
+                <li><a href="#WORK_FLOW">WORK FLOW</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- 全ページ共通見出しセクション -->
+    <secion class="head">
+        <div class="head-container">
+            <h2 class="head-title">
+                <div class="en">Web Site</div>
+                <div class="ja">DESIGN CAFEさま(架空) ランディングページ
+                </div>
+            </h2>
+        </div>
+    </secion>
+
+    <!-- mainの制作実績紹介セクション -->
+    <main>
+        <section class="works">
+            <div class="works_imgs_contents">
+                <img src="./images/works/mockup_PCSP_DESIGNCAFE.png" alt="DESIGNCAFEPC/SPモックアップ">
+                <img src="./images/works/PC_DESIGNCAFE.png" alt="DESIGNCAFEサイトフルページ">
+            </div>
+
+            <div class="works_description">
+                <h3>ターゲット&Webサイト作成の背景</h3>
+                <p>40代会社員。都会の喧騒を忘れ、落ち着いた静けさの中で非日常の安らぎを得られる、大人のための空間をイメージしています。</p>
+
+                <h3>制作期間</h3>
+                <p>14日間</p>
+
+                <h3>使用ツール</h3>
+                <p>Figma, VSCode(HTML, CSS, JavaScript, jQuery), GitHub</p>
+
+                <h3>担当範囲</h3>
+                <p>デザインカンプ見本を基にコーディング→実装</p>
+
+                <h3>なぜこのデザイン？</h3>
+                <p>大人の落ち着きを表現できるように全体の彩度と明度を落としたブラウン系の配色に目を引く赤をアクセントカラーに選んでいます。写真や文字組みを全て中央揃えにすることで左右対称の配置にし、全体的にクラシカルで洗練され印象を与えることができます。
+                </p>
+
+                <h3>コーディングで意識したこと</h3>
+                <p> デザインカンプを基に文字サイズ、余白を1pxのズレなく再現するようにしました。FVの画像、店内Gellary写真はjQueryを使い時間経過で自動で流れるようにしています。サイトのどの階層にいても迷わずにTOPページに戻れるようにTOPボタンは画面右下に常にくるようにしています。
+                    またPC, スマホ(SP)どちらからも見られるようにレスポンシブ対応させました。SP版ではヘッダーメニューを【三】の形のハンバーガーメニューにすることですっきりシンプルに仕上げています。</p>
+
+            </div>
+        </section>
+
+
+        <div class="PC_btn_contact_center">
+            <a href="all_works.html" class="PC_btn">実績一覧に戻る</a>
+        </div>
+
+    </main>
+
+
+    <!--フッター部分-->
+    <footer>
+        <section id="footer">
+            <div class="footer_inner">
+                <h5 class="footer-logo">
+                    <a href="./index.html">
+                        <img src="./images/logo_icon.svg" alt="fuma design logo">
+                    </a>
+                </h5>
+                <div class="footer_main">
+                    <nav class="footer-nav">
+                        <ul>
+                            <li><a href="index.html">HOME</a></li>
+                            <li><a href="concept.html">CONCEPT</a></li>
+                            <li><a href="about_me.html">ABOUT ME</a></li>
+                            <li><a href="all_works.html">WORKS</a></li>
+                            <li><a href="#WORK_FLOW">WORK FLOW</a></li>
+                            <li><a href="contact.html">CONTACT</a></li>
+                        </ul>
+                    </nav>
+                    <p><small>&copy; 2026 fuma design</small></p>
+                </div>
+            </div>
+
+            <div class="to_Top_btn">
+                <a href="#header">
+                    <img src="./images/PC_toTOP_btn.png" alt="トップへ戻るボタン" /></a>
+
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>

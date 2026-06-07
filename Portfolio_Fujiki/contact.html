@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fuma design Portfolio</title>
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <!--GoogleFonts読み込み-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@300..700&family=Zen+Kaku+Gothic+New&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/contact.css">
+</head>
+
+
+<body>
+    <!-- ヘッダー部分 -->
+    <header id="header">
+        <h1 class="logo">
+            <a href="./index.html">
+                <img src="./images/logo_icon.svg" alt="fuma design logo" />
+            </a>
+        </h1>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="about_me.html">ABOUT ME</a></li>
+                <li><a href="all_works.html">WORKS</a></li>
+                <li><a href="#WORK_FLOW">WORK FLOW</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <!-- コーディング5回目で ハンバーガー追記 -->
+        <div class="hamburger">
+            <span></span>
+        </div>
+
+        <!-- sp版ハンバーガー押したときにでるli -->
+        <nav class="header-nav-sp">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="about_me.html">ABOUT ME</a></li>
+                <li><a href="all_works.html">WORKS</a></li>
+                <li><a href="#WORK_FLOW">WORK FLOW</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- 全ページ共通見出しセクション -->
+        <secion class="head">
+            <div class="head-container">
+                <h2 class="head-title">
+                    <div class="en">CONTACT</div>
+                    <div class="ja"> お問い合わせはこちらから。</div>
+                </h2>
+            </div>
+        </secion>
+
+        <section class="contact_form">
+            <p>
+                WEB制作、バナー制作などのご依頼、<br>
+                外部パートナーとして業務委託など承っております。<br>
+                どんな小さなことでもけっこうです。<br>
+                ご相談は以下のフォームからお送りください。
+            </p>
+
+            <form
+                action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSdLePrIBzXU5JbsBwzNGz2Bdhxi6LG5f37WIcCJhVoJs6Uv-g/formResponse"
+                class="c-form" method="POST">
+
+                <div class="c-form__item">
+                    <label class="c-form__label" for="field-name">お名前</label>
+                    <input name="entry.2073678484" class="c-form__input" id="field-name" placeholder="田中　太郎" type="text"
+                        required="required" />
+                </div>
+                <div class="c-form__item">
+                    <label class="c-form__label" for="field-mail">フリガナ</label>
+                    <input name="entry.965266026" class="c-form__input" id="field-mail" placeholder="タナカ　タロウ"
+                        type="text" required="required" />
+                </div>
+                <div class="c-form__item">
+                    <label class="c-form__label" for="field-mail">メールアドレス</label>
+                    <input name="entry.1402230953" class="c-form__input" id="field-mail"
+                        placeholder="tanakatarou@gmail.com" type="text" required="required" />
+                </div>
+                <div class="c-form__item">
+                    <label class="c-form__label" for="field-category">ご相談カテゴリ</label>
+                    <input name="entry.1511403208" class="c-form__input" id="field-category" placeholder="" type="text"
+                        required="required" />
+                </div>
+                <div class="c-form__item">
+                    <label name="entry.2143330440" class="c-form__label"
+                        for="field-consultation_content">ご相談・ご依頼内容</label>
+                    <textarea class="c-form__input" id="field-consultation_content" placeholder="お仕事の概要、ご相談内容等ご記入お願いいたします。
+●制作物
+●スケジュール感
+●ご予算
+etc..."></textarea>
+                </div>
+
+
+                <div class="c-form__submit">
+                    <button type="submit">送信する</button>
+                </div>
+            </form>
+        </section>
+        <div class="PC_btn_contact_center">
+            <a href="all_works.html" class="PC_btn">実績一覧に戻る</a>
+        </div>
+
+    </main>
+
+    <!--フッター部分-->
+    <footer>
+        <section id="footer">
+            <div class="footer_inner">
+                <h5 class="footer-logo">
+                    <a href="./index.html">
+                        <img src="./images/logo_icon.svg" alt="fuma design logo">
+                    </a>
+                </h5>
+                <div class="footer_main">
+                    <nav class="footer-nav">
+                        <ul>
+                            <li><a href="index.html">HOME</a></li>
+                            <li><a href="concept.html">CONCEPT</a></li>
+                            <li><a href="about_me.html">ABOUT ME</a></li>
+                            <li><a href="all_works.html">WORKS</a></li>
+                            <li><a href="#WORK_FLOW">WORK FLOW</a></li>
+                            <li><a href="contact.html">CONTACT</a></li>
+                        </ul>
+                    </nav>
+                    <p><small>&copy; 2026 fuma design</small></p>
+                </div>
+            </div>
+
+            <div class="to_Top_btn">
+                <a href="#header">
+                    <img src="./images/PC_toTOP_btn.png" alt="トップへ戻るボタン" /></a>
+
+            </div>
+        </section>
+
+
+    </footer>
+</body>
+
+</html>
